@@ -1,23 +1,21 @@
-import React from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import Home from './pages/Home'
+import React from "react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Home from "./pages/Home";
 
-
-const App = () => {
+function App() {
   return (
-    <div>
-      <BrowserRouter>
+    <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<h1>about Page</h1>} />
-        <Route path="/contact" element={<h1>contact Page</h1>} />
-        <Route path="/register" element={<h1>register Page</h1>} />
-        <Route path="/login" element={<h1>login Page</h1>} />
-        <Route path="*" element={<h1>404 not found</h1>} />
+        <Route path="/" element={<Home />} >
+        <Route path="about" element={<h1>About Page</h1>} />
+        <Route path="contact" element={<h1>Contact Page</h1>} />
+        <Route path="register" element={<h1>Register Page</h1>} />
+        <Route path="login" element={<h1>Login Page</h1>} />
+        </Route>
+        <Route path="*" element={<h1>404 Not Found</h1>} />
       </Routes>
-      </BrowserRouter>
-    </div>
-  )
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
